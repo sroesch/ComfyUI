@@ -96,8 +96,8 @@ SDXL_SAMPLER="dpmpp_2m" / SDXL_SCHEDULER="karras" / SDXL_STEPS=30 / SDXL_CFG=7
 | Config | Unified Memory |
 |--------|----------------|
 | SDXL generation | ~20 GB |
-| oMLX `Qwen3.6-35B-A3B-8bit` loaded | ~35 GB (8-bit weights) |
-| oMLX + SDXL concurrent | ~55 GB (est. — sum of weights) |
+| oMLX `Qwen4-35B-A3B` loaded (alias, currently oQ6h, INFRA-104) | ~30 GB resident |
+| oMLX + SDXL concurrent | ~50 GB (est. — sum of weights) |
 | SDXL + InstantID + FaceDetailer | ~35–40 GB |
 | ComfyUI idle | <2 GB |
 
